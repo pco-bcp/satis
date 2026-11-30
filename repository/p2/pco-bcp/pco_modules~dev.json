@@ -264,6 +264,32 @@
             },
             {
                 "name": "pco-bcp/pco_modules",
+                "version": "dev-1205--fix-undefiled-array-key-manage-subscriber",
+                "version_normalized": "dev-1205--fix-undefiled-array-key-manage-subscriber",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:pco-bcp/pco_modules.git",
+                    "reference": "b0dbb273ea3c3df128b28daa35b63047467236cf"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/pco-bcp/pco_modules/zipball/b0dbb273ea3c3df128b28daa35b63047467236cf",
+                    "reference": "b0dbb273ea3c3df128b28daa35b63047467236cf",
+                    "shasum": ""
+                },
+                "time": "2026-11-30T16:51:49+00:00",
+                "type": "drupal-module",
+                "license": [
+                    "GPL-2.0+"
+                ],
+                "description": "PCO Custom Modules",
+                "support": {
+                    "source": "https://github.com/pco-bcp/pco_modules/tree/1205--fix-undefiled-array-key-manage-subscriber"
+                },
+                "published-time": "2026-11-30T17:00:08+00:00"
+            },
+            {
+                "name": "pco-bcp/pco_modules",
                 "version": "dev-1278-cache-control-akamai-headers",
                 "version_normalized": "dev-1278-cache-control-akamai-headers",
                 "source": {
