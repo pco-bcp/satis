@@ -15918,15 +15918,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "63434c63040b53d02a14b0335f8ea15bea68c826"
+                    "reference": "a0ca6965dec026bc86ec73b3a739105873557dc7"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/63434c63040b53d02a14b0335f8ea15bea68c826",
-                    "reference": "63434c63040b53d02a14b0335f8ea15bea68c826",
+                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/a0ca6965dec026bc86ec73b3a739105873557dc7",
+                    "reference": "a0ca6965dec026bc86ec73b3a739105873557dc7",
                     "shasum": ""
                 },
-                "time": "2026-11-25T16:46:47+00:00",
+                "time": "2026-12-01T14:53:45+00:00",
                 "default-branch": true,
                 "type": "drupal-custom-module",
                 "license": [
@@ -15936,7 +15936,7 @@
                 "support": {
                     "source": "https://github.com/pco-bcp/pm_modules/tree/5.1.x"
                 },
-                "published-time": "2026-11-25T16:53:37+00:00"
+                "published-time": "2026-12-01T15:05:29+00:00"
             },
             "dev-1012-change-alt-des-fields-PG-2025-10-01": {
                 "name": "pco-bcp/pm_modules",
@@ -16249,32 +16249,6 @@
                     "source": "https://github.com/pco-bcp/pm_modules/tree/1368--fix-pin-featured-items-to-specific-positions"
                 },
                 "published-time": "2026-11-16T14:12:51+00:00"
-            },
-            "dev-1377-fix-videos-list-timezone": {
-                "name": "pco-bcp/pm_modules",
-                "version": "dev-1377-fix-videos-list-timezone",
-                "version_normalized": "dev-1377-fix-videos-list-timezone",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "a90819d74ffda155f5844809f88e3f0085cf3b65"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/a90819d74ffda155f5844809f88e3f0085cf3b65",
-                    "reference": "a90819d74ffda155f5844809f88e3f0085cf3b65",
-                    "shasum": ""
-                },
-                "time": "2026-11-23T20:45:48+00:00",
-                "type": "drupal-custom-module",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PM Custom Modules",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pm_modules/tree/1377-fix-videos-list-timezone"
-                },
-                "published-time": "2026-11-23T20:52:34+00:00"
             },
             "dev-222--pm-cron-d-check": {
                 "name": "pco-bcp/pm_modules",
