@@ -15918,15 +15918,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "dee08de4ca69a6c8466b1f4a6fb467058d020946"
+                    "reference": "1ac45952f3dce41524340eeea1eb342277bc18fb"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/dee08de4ca69a6c8466b1f4a6fb467058d020946",
-                    "reference": "dee08de4ca69a6c8466b1f4a6fb467058d020946",
+                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/1ac45952f3dce41524340eeea1eb342277bc18fb",
+                    "reference": "1ac45952f3dce41524340eeea1eb342277bc18fb",
                     "shasum": ""
                 },
-                "time": "2026-12-01T15:56:03+00:00",
+                "time": "2026-12-01T18:52:39+00:00",
                 "default-branch": true,
                 "type": "drupal-custom-module",
                 "license": [
@@ -15936,7 +15936,7 @@
                 "support": {
                     "source": "https://github.com/pco-bcp/pm_modules/tree/5.1.x"
                 },
-                "published-time": "2026-12-01T16:09:14+00:00"
+                "published-time": "2026-12-01T18:59:51+00:00"
             },
             "dev-1012-change-alt-des-fields-PG-2025-10-01": {
                 "name": "pco-bcp/pm_modules",
@@ -16145,32 +16145,6 @@
                     "source": "https://github.com/pco-bcp/pm_modules/tree/1258--update-subject-contact-form"
                 },
                 "published-time": "2026-11-10T21:57:25+00:00"
-            },
-            "dev-1315-fix-php-errors-on-prod": {
-                "name": "pco-bcp/pm_modules",
-                "version": "dev-1315-fix-php-errors-on-prod",
-                "version_normalized": "dev-1315-fix-php-errors-on-prod",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "0f9b0bc7ac8df028010bd52231a173f14bc05bd5"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/0f9b0bc7ac8df028010bd52231a173f14bc05bd5",
-                    "reference": "0f9b0bc7ac8df028010bd52231a173f14bc05bd5",
-                    "shasum": ""
-                },
-                "time": "2026-12-01T01:12:31+00:00",
-                "type": "drupal-custom-module",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PM Custom Modules",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pm_modules/tree/1315-fix-php-errors-on-prod"
-                },
-                "published-time": "2026-12-01T01:18:21+00:00"
             },
             "dev-1332-fix-oobtargeterror": {
                 "name": "pco-bcp/pm_modules",
