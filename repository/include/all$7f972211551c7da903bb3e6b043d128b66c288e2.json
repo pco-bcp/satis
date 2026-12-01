@@ -18963,15 +18963,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pm_theme.git",
-                    "reference": "893cdb629b63adf68073330ea8a79da5cae15f3d"
+                    "reference": "97c9e5c1081cd6b365ee2daa4f4c80259b5a32da"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_theme/zipball/893cdb629b63adf68073330ea8a79da5cae15f3d",
-                    "reference": "893cdb629b63adf68073330ea8a79da5cae15f3d",
+                    "url": "https://api.github.com/repos/pco-bcp/pm_theme/zipball/97c9e5c1081cd6b365ee2daa4f4c80259b5a32da",
+                    "reference": "97c9e5c1081cd6b365ee2daa4f4c80259b5a32da",
                     "shasum": ""
                 },
-                "time": "2026-11-25T15:59:23+00:00",
+                "time": "2026-12-01T15:26:27+00:00",
                 "default-branch": true,
                 "type": "drupal-custom-theme",
                 "license": [
@@ -18981,7 +18981,7 @@
                 "support": {
                     "source": "https://github.com/pco-bcp/pm_theme/tree/5.1.x"
                 },
-                "published-time": "2026-11-25T16:06:32+00:00"
+                "published-time": "2026-12-01T15:33:03+00:00"
             },
             "dev-1098--fix-custom-list-indentation": {
                 "name": "pco-bcp/pm_theme",
@@ -19396,32 +19396,6 @@
                 "description": "PM Theme",
                 "support": {
                     "source": "https://github.com/pco-bcp/pm_theme/tree/822-tablet-layout-for-3-column-news-2025-06-03"
-                },
-                "published-time": "2026-11-10T21:57:25+00:00"
-            },
-            "dev-836--refactor-page-title-code-in-preproces_page-hook": {
-                "name": "pco-bcp/pm_theme",
-                "version": "dev-836--refactor-page-title-code-in-preproces_page-hook",
-                "version_normalized": "dev-836--refactor-page-title-code-in-preproces_page-hook",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pm_theme.git",
-                    "reference": "b1e5b836fcfaaa19d36308688906bebfb67b78fa"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_theme/zipball/b1e5b836fcfaaa19d36308688906bebfb67b78fa",
-                    "reference": "b1e5b836fcfaaa19d36308688906bebfb67b78fa",
-                    "shasum": ""
-                },
-                "time": "2026-11-02T15:59:08+00:00",
-                "type": "drupal-custom-theme",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PM Theme",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pm_theme/tree/836--refactor-page-title-code-in-preproces_page-hook"
                 },
                 "published-time": "2026-11-10T21:57:25+00:00"
             },
