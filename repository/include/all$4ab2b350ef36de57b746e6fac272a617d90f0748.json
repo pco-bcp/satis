@@ -15918,15 +15918,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "a0ca6965dec026bc86ec73b3a739105873557dc7"
+                    "reference": "dee08de4ca69a6c8466b1f4a6fb467058d020946"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/a0ca6965dec026bc86ec73b3a739105873557dc7",
-                    "reference": "a0ca6965dec026bc86ec73b3a739105873557dc7",
+                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/dee08de4ca69a6c8466b1f4a6fb467058d020946",
+                    "reference": "dee08de4ca69a6c8466b1f4a6fb467058d020946",
                     "shasum": ""
                 },
-                "time": "2026-12-01T14:53:45+00:00",
+                "time": "2026-12-01T15:56:03+00:00",
                 "default-branch": true,
                 "type": "drupal-custom-module",
                 "license": [
@@ -15936,7 +15936,7 @@
                 "support": {
                     "source": "https://github.com/pco-bcp/pm_modules/tree/5.1.x"
                 },
-                "published-time": "2026-12-01T15:05:29+00:00"
+                "published-time": "2026-12-01T16:09:14+00:00"
             },
             "dev-1012-change-alt-des-fields-PG-2025-10-01": {
                 "name": "pco-bcp/pm_modules",
@@ -16195,32 +16195,6 @@
                 "description": "PM Custom Modules",
                 "support": {
                     "source": "https://github.com/pco-bcp/pm_modules/tree/1332-fix-oobtargeterror"
-                },
-                "published-time": "2026-11-10T21:57:25+00:00"
-            },
-            "dev-1353-reorganize-gtm": {
-                "name": "pco-bcp/pm_modules",
-                "version": "dev-1353-reorganize-gtm",
-                "version_normalized": "dev-1353-reorganize-gtm",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "73620245f9b82bd85bd3fd06c823c9ec2417455e"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/73620245f9b82bd85bd3fd06c823c9ec2417455e",
-                    "reference": "73620245f9b82bd85bd3fd06c823c9ec2417455e",
-                    "shasum": ""
-                },
-                "time": "2026-10-20T15:29:33+00:00",
-                "type": "drupal-custom-module",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PM Custom Modules",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pm_modules/tree/1353-reorganize-gtm"
                 },
                 "published-time": "2026-11-10T21:57:25+00:00"
             },
