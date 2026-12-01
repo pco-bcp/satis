@@ -15918,15 +15918,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "1ac45952f3dce41524340eeea1eb342277bc18fb"
+                    "reference": "8f40847f75e8ccf3077070cf97c6aabc0c940f85"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/1ac45952f3dce41524340eeea1eb342277bc18fb",
-                    "reference": "1ac45952f3dce41524340eeea1eb342277bc18fb",
+                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/8f40847f75e8ccf3077070cf97c6aabc0c940f85",
+                    "reference": "8f40847f75e8ccf3077070cf97c6aabc0c940f85",
                     "shasum": ""
                 },
-                "time": "2026-12-01T18:52:39+00:00",
+                "time": "2026-12-01T20:02:07+00:00",
                 "default-branch": true,
                 "type": "drupal-custom-module",
                 "license": [
@@ -15936,7 +15936,7 @@
                 "support": {
                     "source": "https://github.com/pco-bcp/pm_modules/tree/5.1.x"
                 },
-                "published-time": "2026-12-01T18:59:51+00:00"
+                "published-time": "2026-12-01T20:08:30+00:00"
             },
             "dev-1012-change-alt-des-fields-PG-2025-10-01": {
                 "name": "pco-bcp/pm_modules",
@@ -16015,32 +16015,6 @@
                     "source": "https://github.com/pco-bcp/pm_modules/tree/1043-wave-fixes-for-PG"
                 },
                 "published-time": "2026-11-10T21:57:25+00:00"
-            },
-            "dev-1154-table-styles": {
-                "name": "pco-bcp/pm_modules",
-                "version": "dev-1154-table-styles",
-                "version_normalized": "dev-1154-table-styles",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "b82d04d54c26cd9659a36106a8bfaa4142beea58"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/b82d04d54c26cd9659a36106a8bfaa4142beea58",
-                    "reference": "b82d04d54c26cd9659a36106a8bfaa4142beea58",
-                    "shasum": ""
-                },
-                "time": "2026-11-27T17:27:04+00:00",
-                "type": "drupal-custom-module",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PM Custom Modules",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pm_modules/tree/1154-table-styles"
-                },
-                "published-time": "2026-11-27T17:32:17+00:00"
             },
             "dev-1212-remove-alt-in-multi-upload-tool": {
                 "name": "pco-bcp/pm_modules",
@@ -18911,15 +18885,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pm_theme.git",
-                    "reference": "97c9e5c1081cd6b365ee2daa4f4c80259b5a32da"
+                    "reference": "4fac94873d60b9ce6c55f63c8b3e872c8737e1fe"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_theme/zipball/97c9e5c1081cd6b365ee2daa4f4c80259b5a32da",
-                    "reference": "97c9e5c1081cd6b365ee2daa4f4c80259b5a32da",
+                    "url": "https://api.github.com/repos/pco-bcp/pm_theme/zipball/4fac94873d60b9ce6c55f63c8b3e872c8737e1fe",
+                    "reference": "4fac94873d60b9ce6c55f63c8b3e872c8737e1fe",
                     "shasum": ""
                 },
-                "time": "2026-12-01T15:26:27+00:00",
+                "time": "2026-12-01T20:01:37+00:00",
                 "default-branch": true,
                 "type": "drupal-custom-theme",
                 "license": [
@@ -18929,7 +18903,7 @@
                 "support": {
                     "source": "https://github.com/pco-bcp/pm_theme/tree/5.1.x"
                 },
-                "published-time": "2026-12-01T15:33:03+00:00"
+                "published-time": "2026-12-01T20:08:30+00:00"
             },
             "dev-1098--fix-custom-list-indentation": {
                 "name": "pco-bcp/pm_theme",
@@ -18956,32 +18930,6 @@
                     "source": "https://github.com/pco-bcp/pm_theme/tree/1098--fix-custom-list-indentation"
                 },
                 "published-time": "2026-11-10T21:57:25+00:00"
-            },
-            "dev-1154-table-styles": {
-                "name": "pco-bcp/pm_theme",
-                "version": "dev-1154-table-styles",
-                "version_normalized": "dev-1154-table-styles",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pm_theme.git",
-                    "reference": "034934ce87076cc52ae517ab56f06cac5f3b136e"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_theme/zipball/034934ce87076cc52ae517ab56f06cac5f3b136e",
-                    "reference": "034934ce87076cc52ae517ab56f06cac5f3b136e",
-                    "shasum": ""
-                },
-                "time": "2026-11-27T18:18:14+00:00",
-                "type": "drupal-custom-theme",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PM Theme",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pm_theme/tree/1154-table-styles"
-                },
-                "published-time": "2026-11-27T18:22:46+00:00"
             },
             "dev-1278-twig-webform-page": {
                 "name": "pco-bcp/pm_theme",

@@ -138,15 +138,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "1ac45952f3dce41524340eeea1eb342277bc18fb"
+                    "reference": "8f40847f75e8ccf3077070cf97c6aabc0c940f85"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/1ac45952f3dce41524340eeea1eb342277bc18fb",
-                    "reference": "1ac45952f3dce41524340eeea1eb342277bc18fb",
+                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/8f40847f75e8ccf3077070cf97c6aabc0c940f85",
+                    "reference": "8f40847f75e8ccf3077070cf97c6aabc0c940f85",
                     "shasum": ""
                 },
-                "time": "2026-12-01T18:52:39+00:00",
+                "time": "2026-12-01T20:02:07+00:00",
                 "default-branch": true,
                 "type": "drupal-custom-module",
                 "license": [
@@ -156,7 +156,7 @@
                 "support": {
                     "source": "https://github.com/pco-bcp/pm_modules/tree/5.1.x"
                 },
-                "published-time": "2026-12-01T18:59:51+00:00"
+                "published-time": "2026-12-01T20:08:30+00:00"
             },
             {
                 "name": "pco-bcp/pm_modules",
@@ -235,32 +235,6 @@
                     "source": "https://github.com/pco-bcp/pm_modules/tree/1043-wave-fixes-for-PG"
                 },
                 "published-time": "2026-11-10T21:57:25+00:00"
-            },
-            {
-                "name": "pco-bcp/pm_modules",
-                "version": "dev-1154-table-styles",
-                "version_normalized": "dev-1154-table-styles",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "b82d04d54c26cd9659a36106a8bfaa4142beea58"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/b82d04d54c26cd9659a36106a8bfaa4142beea58",
-                    "reference": "b82d04d54c26cd9659a36106a8bfaa4142beea58",
-                    "shasum": ""
-                },
-                "time": "2026-11-27T17:27:04+00:00",
-                "type": "drupal-custom-module",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PM Custom Modules",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pm_modules/tree/1154-table-styles"
-                },
-                "published-time": "2026-11-27T17:32:17+00:00"
             },
             {
                 "name": "pco-bcp/pm_modules",
