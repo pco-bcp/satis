@@ -13185,15 +13185,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pco_modules.git",
-                    "reference": "77da37f0be0bfdc09e5ce56c4b8a2d144ab0172f"
+                    "reference": "c08e5c598f71b1a8c36acb5a734776db74323d3f"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pco_modules/zipball/77da37f0be0bfdc09e5ce56c4b8a2d144ab0172f",
-                    "reference": "77da37f0be0bfdc09e5ce56c4b8a2d144ab0172f",
+                    "url": "https://api.github.com/repos/pco-bcp/pco_modules/zipball/c08e5c598f71b1a8c36acb5a734776db74323d3f",
+                    "reference": "c08e5c598f71b1a8c36acb5a734776db74323d3f",
                     "shasum": ""
                 },
-                "time": "2026-11-25T16:00:08+00:00",
+                "time": "2026-12-01T20:29:01+00:00",
                 "default-branch": true,
                 "type": "drupal-module",
                 "license": [
@@ -13203,7 +13203,7 @@
                 "support": {
                     "source": "https://github.com/pco-bcp/pco_modules/tree/5.1.x"
                 },
-                "published-time": "2026-11-25T16:06:32+00:00"
+                "published-time": "2026-12-01T20:33:52+00:00"
             },
             "dev-1109-ordered-list-emails": {
                 "name": "pco-bcp/pco_modules",
@@ -13358,32 +13358,6 @@
                 "description": "PCO Custom Modules",
                 "support": {
                     "source": "https://github.com/pco-bcp/pco_modules/tree/1278-webform-lazy-load"
-                },
-                "published-time": "2026-11-10T21:57:25+00:00"
-            },
-            "dev-1354--fix-title-field-schema-storage": {
-                "name": "pco-bcp/pco_modules",
-                "version": "dev-1354--fix-title-field-schema-storage",
-                "version_normalized": "dev-1354--fix-title-field-schema-storage",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pco_modules.git",
-                    "reference": "8c8884706970cf38a8f8b04724cb0068649b6a0c"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pco_modules/zipball/8c8884706970cf38a8f8b04724cb0068649b6a0c",
-                    "reference": "8c8884706970cf38a8f8b04724cb0068649b6a0c",
-                    "shasum": ""
-                },
-                "time": "2026-10-20T20:17:00+00:00",
-                "type": "drupal-module",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PCO Custom Modules",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pco_modules/tree/1354--fix-title-field-schema-storage"
                 },
                 "published-time": "2026-11-10T21:57:25+00:00"
             },
