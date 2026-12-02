@@ -164,15 +164,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pco_modules.git",
-                    "reference": "c08e5c598f71b1a8c36acb5a734776db74323d3f"
+                    "reference": "69eedbf4906f380663e4cf1579e3f28c7cf40741"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pco_modules/zipball/c08e5c598f71b1a8c36acb5a734776db74323d3f",
-                    "reference": "c08e5c598f71b1a8c36acb5a734776db74323d3f",
+                    "url": "https://api.github.com/repos/pco-bcp/pco_modules/zipball/69eedbf4906f380663e4cf1579e3f28c7cf40741",
+                    "reference": "69eedbf4906f380663e4cf1579e3f28c7cf40741",
                     "shasum": ""
                 },
-                "time": "2026-12-01T20:29:01+00:00",
+                "time": "2026-12-01T20:54:38+00:00",
                 "default-branch": true,
                 "type": "drupal-module",
                 "license": [
@@ -182,7 +182,7 @@
                 "support": {
                     "source": "https://github.com/pco-bcp/pco_modules/tree/5.1.x"
                 },
-                "published-time": "2026-12-01T20:33:52+00:00"
+                "published-time": "2026-12-02T14:32:04+00:00"
             },
             {
                 "name": "pco-bcp/pco_modules",
@@ -261,32 +261,6 @@
                     "source": "https://github.com/pco-bcp/pco_modules/tree/1189--fix-french-accent-encoding-in-email"
                 },
                 "published-time": "2026-11-10T21:57:25+00:00"
-            },
-            {
-                "name": "pco-bcp/pco_modules",
-                "version": "dev-1205--fix-undefiled-array-key-manage-subscriber",
-                "version_normalized": "dev-1205--fix-undefiled-array-key-manage-subscriber",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pco_modules.git",
-                    "reference": "b0dbb273ea3c3df128b28daa35b63047467236cf"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pco_modules/zipball/b0dbb273ea3c3df128b28daa35b63047467236cf",
-                    "reference": "b0dbb273ea3c3df128b28daa35b63047467236cf",
-                    "shasum": ""
-                },
-                "time": "2026-11-30T16:51:49+00:00",
-                "type": "drupal-module",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PCO Custom Modules",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pco_modules/tree/1205--fix-undefiled-array-key-manage-subscriber"
-                },
-                "published-time": "2026-11-30T17:00:08+00:00"
             },
             {
                 "name": "pco-bcp/pco_modules",
