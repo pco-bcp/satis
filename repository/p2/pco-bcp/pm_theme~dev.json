@@ -186,6 +186,32 @@
             },
             {
                 "name": "pco-bcp/pm_theme",
+                "version": "dev-1154--fix-table-th-css",
+                "version_normalized": "dev-1154--fix-table-th-css",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:pco-bcp/pm_theme.git",
+                    "reference": "54254c5cde4d468455ecca276ff12da147bc2cee"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/pco-bcp/pm_theme/zipball/54254c5cde4d468455ecca276ff12da147bc2cee",
+                    "reference": "54254c5cde4d468455ecca276ff12da147bc2cee",
+                    "shasum": ""
+                },
+                "time": "2026-12-07T13:38:14+00:00",
+                "type": "drupal-custom-theme",
+                "license": [
+                    "GPL-2.0+"
+                ],
+                "description": "PM Theme",
+                "support": {
+                    "source": "https://github.com/pco-bcp/pm_theme/tree/1154--fix-table-th-css"
+                },
+                "published-time": "2026-12-07T13:44:51+00:00"
+            },
+            {
+                "name": "pco-bcp/pm_theme",
                 "version": "dev-1278-twig-webform-page",
                 "version_normalized": "dev-1278-twig-webform-page",
                 "source": {
