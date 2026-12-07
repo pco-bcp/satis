@@ -18911,15 +18911,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pm_theme.git",
-                    "reference": "4fac94873d60b9ce6c55f63c8b3e872c8737e1fe"
+                    "reference": "019ffbfda9ad9b5b4abdbdd9d6e4964869893751"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_theme/zipball/4fac94873d60b9ce6c55f63c8b3e872c8737e1fe",
-                    "reference": "4fac94873d60b9ce6c55f63c8b3e872c8737e1fe",
+                    "url": "https://api.github.com/repos/pco-bcp/pm_theme/zipball/019ffbfda9ad9b5b4abdbdd9d6e4964869893751",
+                    "reference": "019ffbfda9ad9b5b4abdbdd9d6e4964869893751",
                     "shasum": ""
                 },
-                "time": "2026-12-01T20:01:37+00:00",
+                "time": "2026-12-07T13:48:21+00:00",
                 "default-branch": true,
                 "type": "drupal-custom-theme",
                 "license": [
@@ -18927,9 +18927,9 @@
                 ],
                 "description": "PM Theme",
                 "support": {
-                    "source": "https://github.com/pco-bcp/pm_theme/tree/5.1.4"
+                    "source": "https://github.com/pco-bcp/pm_theme/tree/5.1.x"
                 },
-                "published-time": "2026-12-01T20:08:30+00:00"
+                "published-time": "2026-12-07T13:54:10+00:00"
             },
             "dev-1098--fix-custom-list-indentation": {
                 "name": "pco-bcp/pm_theme",
@@ -18956,32 +18956,6 @@
                     "source": "https://github.com/pco-bcp/pm_theme/tree/1098--fix-custom-list-indentation"
                 },
                 "published-time": "2026-11-10T21:57:25+00:00"
-            },
-            "dev-1154--fix-table-th-css": {
-                "name": "pco-bcp/pm_theme",
-                "version": "dev-1154--fix-table-th-css",
-                "version_normalized": "dev-1154--fix-table-th-css",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pm_theme.git",
-                    "reference": "54254c5cde4d468455ecca276ff12da147bc2cee"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_theme/zipball/54254c5cde4d468455ecca276ff12da147bc2cee",
-                    "reference": "54254c5cde4d468455ecca276ff12da147bc2cee",
-                    "shasum": ""
-                },
-                "time": "2026-12-07T13:38:14+00:00",
-                "type": "drupal-custom-theme",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PM Theme",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pm_theme/tree/1154--fix-table-th-css"
-                },
-                "published-time": "2026-12-07T13:44:51+00:00"
             },
             "dev-1278-twig-webform-page": {
                 "name": "pco-bcp/pm_theme",
