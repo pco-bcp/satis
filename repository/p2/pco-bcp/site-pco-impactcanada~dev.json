@@ -187,7 +187,7 @@
                 ],
                 "description": "Project template for Drupal 11 sites built with the WxT distribution.",
                 "support": {
-                    "source": "https://github.com/pco-bcp/site-pco-impactcanada/tree/11.3.x"
+                    "source": "https://github.com/pco-bcp/site-pco-impactcanada/tree/11.3.13"
                 },
                 "published-time": "2026-12-07T13:44:51+00:00"
             },

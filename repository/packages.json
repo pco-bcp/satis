@@ -1,8 +1,8 @@
 {
     "packages": [],
     "includes": {
-        "include/all$581e7be63acadf1b5bc6adbd8de7ed2ae24270d5.json": {
-            "sha1": "581e7be63acadf1b5bc6adbd8de7ed2ae24270d5"
+        "include/all$9e5262d293ae510f8104a7ed1bff933e92d30af0.json": {
+            "sha1": "9e5262d293ae510f8104a7ed1bff933e92d30af0"
         }
     },
     "metadata-url": "/pco-bcp/satis/main/repository/p2/%package%.json",
