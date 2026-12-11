@@ -8,12 +8,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/site-pco-impactcanada.git",
-                    "reference": "70a8e892fdd52844fbc1f7f1487231722fec23f2"
+                    "reference": "805997cc7e7120d17e611ed1d05676956e529b55"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/site-pco-impactcanada/zipball/70a8e892fdd52844fbc1f7f1487231722fec23f2",
-                    "reference": "70a8e892fdd52844fbc1f7f1487231722fec23f2",
+                    "url": "https://api.github.com/repos/pco-bcp/site-pco-impactcanada/zipball/805997cc7e7120d17e611ed1d05676956e529b55",
+                    "reference": "805997cc7e7120d17e611ed1d05676956e529b55",
                     "shasum": ""
                 },
                 "require": {
@@ -94,7 +94,7 @@
                     "rector/rector": "2.6.2",
                     "squizlabs/php_codesniffer": "^3.0"
                 },
-                "time": "2026-12-04T22:05:57+00:00",
+                "time": "2026-12-10T14:37:21+00:00",
                 "default-branch": true,
                 "type": "drupal-profile",
                 "extra": {
@@ -187,9 +187,9 @@
                 ],
                 "description": "Project template for Drupal 11 sites built with the WxT distribution.",
                 "support": {
-                    "source": "https://github.com/pco-bcp/site-pco-impactcanada/tree/11.3.13"
+                    "source": "https://github.com/pco-bcp/site-pco-impactcanada/tree/11.3.14"
                 },
-                "published-time": "2026-12-07T13:44:51+00:00"
+                "published-time": "2026-12-11T17:38:44+00:00"
             },
             {
                 "name": "pco-bcp/site-pco-impactcanada",
