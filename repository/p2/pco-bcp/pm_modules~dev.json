@@ -138,15 +138,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "8f40847f75e8ccf3077070cf97c6aabc0c940f85"
+                    "reference": "19a1abf4d0f828a9df8ed7df196beda7d755c4e2"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/8f40847f75e8ccf3077070cf97c6aabc0c940f85",
-                    "reference": "8f40847f75e8ccf3077070cf97c6aabc0c940f85",
+                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/19a1abf4d0f828a9df8ed7df196beda7d755c4e2",
+                    "reference": "19a1abf4d0f828a9df8ed7df196beda7d755c4e2",
                     "shasum": ""
                 },
-                "time": "2026-12-01T20:02:07+00:00",
+                "time": "2026-12-15T20:10:25+00:00",
                 "default-branch": true,
                 "type": "drupal-custom-module",
                 "license": [
@@ -154,9 +154,9 @@
                 ],
                 "description": "PM Custom Modules",
                 "support": {
-                    "source": "https://github.com/pco-bcp/pm_modules/tree/5.1.5"
+                    "source": "https://github.com/pco-bcp/pm_modules/tree/5.1.x"
                 },
-                "published-time": "2026-12-01T20:08:30+00:00"
+                "published-time": "2026-12-15T20:17:14+00:00"
             },
             {
                 "name": "pco-bcp/pm_modules",
@@ -368,32 +368,6 @@
             },
             {
                 "name": "pco-bcp/pm_modules",
-                "version": "dev-1368--feat-pin-rotating-featured-item",
-                "version_normalized": "dev-1368--feat-pin-rotating-featured-item",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "945811cf076b369de66463c73425c5a1a611508a"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/945811cf076b369de66463c73425c5a1a611508a",
-                    "reference": "945811cf076b369de66463c73425c5a1a611508a",
-                    "shasum": ""
-                },
-                "time": "2026-12-11T17:32:29+00:00",
-                "type": "drupal-custom-module",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PM Custom Modules",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pm_modules/tree/1368--feat-pin-rotating-featured-item"
-                },
-                "published-time": "2026-12-11T17:38:44+00:00"
-            },
-            {
-                "name": "pco-bcp/pm_modules",
                 "version": "dev-1368--fix-pin-featured-items-to-specific-positions",
                 "version_normalized": "dev-1368--fix-pin-featured-items-to-specific-positions",
                 "source": {
@@ -417,32 +391,6 @@
                     "source": "https://github.com/pco-bcp/pm_modules/tree/1368--fix-pin-featured-items-to-specific-positions"
                 },
                 "published-time": "2026-11-16T14:12:51+00:00"
-            },
-            {
-                "name": "pco-bcp/pm_modules",
-                "version": "dev-1400-french-months",
-                "version_normalized": "dev-1400-french-months",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "2abd36d70b97b2554e6fc372e73ff31d2cd2d0d9"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/2abd36d70b97b2554e6fc372e73ff31d2cd2d0d9",
-                    "reference": "2abd36d70b97b2554e6fc372e73ff31d2cd2d0d9",
-                    "shasum": ""
-                },
-                "time": "2026-12-14T21:39:25+00:00",
-                "type": "drupal-custom-module",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PM Custom Modules",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pm_modules/tree/1400-french-months"
-                },
-                "published-time": "2026-12-14T21:46:16+00:00"
             },
             {
                 "name": "pco-bcp/pm_modules",
