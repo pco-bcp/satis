@@ -3283,18 +3283,18 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pco_cities.git",
-                    "reference": "f298a32afded1103f31525ce99a86180bb828186"
+                    "reference": "8250195f64b040224b899b8e5e304ae488981e49"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pco_cities/zipball/f298a32afded1103f31525ce99a86180bb828186",
-                    "reference": "f298a32afded1103f31525ce99a86180bb828186",
+                    "url": "https://api.github.com/repos/pco-bcp/pco_cities/zipball/8250195f64b040224b899b8e5e304ae488981e49",
+                    "reference": "8250195f64b040224b899b8e5e304ae488981e49",
                     "shasum": ""
                 },
                 "require": {
                     "drupalwxt/wxt": "6.3.0"
                 },
-                "time": "2026-12-18T22:28:31+00:00",
+                "time": "2026-12-21T20:46:07+00:00",
                 "type": "drupal-profile",
                 "extra": {
                     "installer-types": [
@@ -3363,7 +3363,7 @@
                 "support": {
                     "source": "https://github.com/pco-bcp/pco_cities/tree/test/ucac-trialing-functionality-locally"
                 },
-                "published-time": "2026-12-21T13:53:50+00:00"
+                "published-time": "2026-12-21T21:02:30+00:00"
             },
             {
                 "name": "pco-bcp/pco_cities",
