@@ -16472,15 +16472,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "a65518f48b164c5ac20c1916146ea9d845a748a0"
+                    "reference": "43e7f5ae3ab0ab5f3fb073df3730be93cc77dafe"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/a65518f48b164c5ac20c1916146ea9d845a748a0",
-                    "reference": "a65518f48b164c5ac20c1916146ea9d845a748a0",
+                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/43e7f5ae3ab0ab5f3fb073df3730be93cc77dafe",
+                    "reference": "43e7f5ae3ab0ab5f3fb073df3730be93cc77dafe",
                     "shasum": ""
                 },
-                "time": "2026-12-22T20:32:21+00:00",
+                "time": "2026-12-22T20:56:05+00:00",
                 "type": "drupal-custom-module",
                 "license": [
                     "GPL-2.0+"
@@ -16489,7 +16489,7 @@
                 "support": {
                     "source": "https://github.com/pco-bcp/pm_modules/tree/1407--fix-circular-ref-for-twig"
                 },
-                "published-time": "2026-12-22T20:38:50+00:00"
+                "published-time": "2026-12-22T21:02:52+00:00"
             },
             "dev-222--pm-cron-d-check": {
                 "name": "pco-bcp/pm_modules",
