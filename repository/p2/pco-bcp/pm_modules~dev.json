@@ -154,7 +154,7 @@
                 ],
                 "description": "PM Custom Modules",
                 "support": {
-                    "source": "https://github.com/pco-bcp/pm_modules/tree/5.1.x"
+                    "source": "https://github.com/pco-bcp/pm_modules/tree/5.1.7"
                 },
                 "published-time": "2026-12-23T16:39:42+00:00"
             },
