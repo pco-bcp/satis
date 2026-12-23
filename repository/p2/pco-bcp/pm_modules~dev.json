@@ -138,15 +138,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "c62bc077c98ab4f7bd5902eb58b0b4cc00c0f38a"
+                    "reference": "bf20c8b81178214ebd352ac9db10aef8edca5b17"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/c62bc077c98ab4f7bd5902eb58b0b4cc00c0f38a",
-                    "reference": "c62bc077c98ab4f7bd5902eb58b0b4cc00c0f38a",
+                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/bf20c8b81178214ebd352ac9db10aef8edca5b17",
+                    "reference": "bf20c8b81178214ebd352ac9db10aef8edca5b17",
                     "shasum": ""
                 },
-                "time": "2026-12-23T15:57:55+00:00",
+                "time": "2026-12-23T16:34:18+00:00",
                 "default-branch": true,
                 "type": "drupal-custom-module",
                 "license": [
@@ -156,7 +156,7 @@
                 "support": {
                     "source": "https://github.com/pco-bcp/pm_modules/tree/5.1.x"
                 },
-                "published-time": "2026-12-23T16:07:07+00:00"
+                "published-time": "2026-12-23T16:39:42+00:00"
             },
             {
                 "name": "pco-bcp/pm_modules",
@@ -391,32 +391,6 @@
                     "source": "https://github.com/pco-bcp/pm_modules/tree/1368--fix-pin-featured-items-to-specific-positions"
                 },
                 "published-time": "2026-11-16T14:12:51+00:00"
-            },
-            {
-                "name": "pco-bcp/pm_modules",
-                "version": "dev-1395--update-to-11.4",
-                "version_normalized": "dev-1395--update-to-11.4",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "40c466b55e4158ecc5b5f0cbae903f2be11a675f"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/40c466b55e4158ecc5b5f0cbae903f2be11a675f",
-                    "reference": "40c466b55e4158ecc5b5f0cbae903f2be11a675f",
-                    "shasum": ""
-                },
-                "time": "2026-12-23T16:24:08+00:00",
-                "type": "drupal-custom-module",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PM Custom Modules",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pm_modules/tree/1395--update-to-11.4"
-                },
-                "published-time": "2026-12-23T16:29:03+00:00"
             },
             {
                 "name": "pco-bcp/pm_modules",
