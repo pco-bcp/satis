@@ -16211,15 +16211,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "b5645edc45d6126c394cc0cdd5217ffc626a6d72"
+                    "reference": "c62bc077c98ab4f7bd5902eb58b0b4cc00c0f38a"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/b5645edc45d6126c394cc0cdd5217ffc626a6d72",
-                    "reference": "b5645edc45d6126c394cc0cdd5217ffc626a6d72",
+                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/c62bc077c98ab4f7bd5902eb58b0b4cc00c0f38a",
+                    "reference": "c62bc077c98ab4f7bd5902eb58b0b4cc00c0f38a",
                     "shasum": ""
                 },
-                "time": "2026-12-15T20:59:36+00:00",
+                "time": "2026-12-23T15:57:55+00:00",
                 "default-branch": true,
                 "type": "drupal-custom-module",
                 "license": [
@@ -16227,9 +16227,9 @@
                 ],
                 "description": "PM Custom Modules",
                 "support": {
-                    "source": "https://github.com/pco-bcp/pm_modules/tree/5.1.6"
+                    "source": "https://github.com/pco-bcp/pm_modules/tree/5.1.x"
                 },
-                "published-time": "2026-12-15T21:05:07+00:00"
+                "published-time": "2026-12-23T16:07:07+00:00"
             },
             "dev-1012-change-alt-des-fields-PG-2025-10-01": {
                 "name": "pco-bcp/pm_modules",
@@ -16464,32 +16464,6 @@
                     "source": "https://github.com/pco-bcp/pm_modules/tree/1368--fix-pin-featured-items-to-specific-positions"
                 },
                 "published-time": "2026-11-16T14:12:51+00:00"
-            },
-            "dev-1407--fix-circular-ref-for-twig": {
-                "name": "pco-bcp/pm_modules",
-                "version": "dev-1407--fix-circular-ref-for-twig",
-                "version_normalized": "dev-1407--fix-circular-ref-for-twig",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:pco-bcp/pm_modules.git",
-                    "reference": "43e7f5ae3ab0ab5f3fb073df3730be93cc77dafe"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/pco-bcp/pm_modules/zipball/43e7f5ae3ab0ab5f3fb073df3730be93cc77dafe",
-                    "reference": "43e7f5ae3ab0ab5f3fb073df3730be93cc77dafe",
-                    "shasum": ""
-                },
-                "time": "2026-12-22T20:56:05+00:00",
-                "type": "drupal-custom-module",
-                "license": [
-                    "GPL-2.0+"
-                ],
-                "description": "PM Custom Modules",
-                "support": {
-                    "source": "https://github.com/pco-bcp/pm_modules/tree/1407--fix-circular-ref-for-twig"
-                },
-                "published-time": "2026-12-22T21:02:52+00:00"
             },
             "dev-222--pm-cron-d-check": {
                 "name": "pco-bcp/pm_modules",
